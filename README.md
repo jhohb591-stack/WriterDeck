@@ -1,3 +1,93 @@
+# WriterDeck — A 3D-Printed Clamshell Writing Device for iPhone 6s
+
+![Assembly preview](images/assembly_preview.png)
+
+> This is a visual preview rendered from the STL geometry (v10.6 exterior; the v10.10 lower plate has the same overall appearance). Actual surface finish and color have not yet been verified on the printed parts.
+
+WriterDeck is a compact, dedicated writing device that opens like a small laptop. The upper plate holds an iPhone 6s in landscape orientation under a windowed lid. The lower plate houses a slim power bank and a wired P40a ortholinear keyboard running Vial/QMK. The phone provides the display and power connection through an OTG adapter; all typing is done on the keyboard.
+
+- Closed dimensions: **198 × 101.4 × 41.1 mm**; opening angle: **0–140°**
+- Estimated weight: **approx. 235 g** (lower plate ≈160 g, LIGHT upper plate ≈52 g, lid ≈23 g; estimated from model volume, not yet measured)
+- The hinge, stops, and cable routing are integrated into the 3D-printed parts. Additional hardware is limited to M2 inserts and screws.
+- No latch or magnets. Cables are secured with tape.
+
+> **Status: design complete, physical assembly pending.** The JLC upper plate and lid, power bank, and adapter had not arrived when this documentation was written. The design has not yet been validated through a complete physical assembly. See [docs/05_known_issues.md](docs/05_known_issues.md) for items that still need verification. This repository will be updated after the first assembly and fit checks.
+
+## Parts
+
+| Part | Manufacturing process / material | File |
+|---|---|---|
+| Lower plate (v10.10) | Local makerspace, Cubicon Single Plus, black PLA | [STL](stl/Makerspace_Cubicon_PLA_Black__lower_plate_v10.10.stl) |
+| Upper plate (LIGHT) | JLC3DP, MJF PA11 nylon, Natural Gray, unfinished | [STL](stl/JLC_MJF_PA11_NaturalGray__upper_plate_LIGHT_v10.6.stl) |
+| Lid | JLC3DP, JLC Black resin | [STL](stl/JLC_Resin_JLCBlack__lid_v10.6.stl) |
+| Hinge washers ×2 | Printed on the same PLA plate as the lower plate | [STL](stl/Makerspace_Cubicon_PLA_Black__hinge_washers_x2_v10.6.stl) |
+| Reference: reinforced upper plate | Heavier and more expensive than LIGHT; not used | [STL](stl/JLC_MJF_PA11_NaturalGray__upper_plate_v10.6.stl) |
+
+The STL filename prefixes identify the manufacturing source and material. The upper plate, lid, and washers have not changed since v10.6; only the lower plate has advanced to v10.10.
+
+## Required components (summary)
+
+| Component | Qty. | Notes |
+|---|---:|---|
+| iPhone 6s | 1 | Landscape orientation, Home button on the left |
+| P40a keyboard (4×10 ortholinear) | 1 | Wired USB-C, Vial/QMK |
+| TNTOR power bank, 66 × 123 × 9.9 mm | 1 | Charging starts only after pressing its power button |
+| PHIXERO Lightning-to-dual-USB-C adapter (35.1 × 18.3 × 8.7 mm) | 1 | Rigid adapter, plugs directly into the phone |
+| Right-angle USB-C cable | 1 | Right-angle plugs at both ends; 30 cm recommended |
+| USB-A-to-USB-C power cable | 1 | Straight USB-C plug at the adapter end |
+| M2 heat-set inserts | 12 | Upper-plate side |
+| M2 button-head screws | 12 | 6 for lid, 2 for hinge, 4 for keyboard |
+
+See [docs/02_bom_and_ordering.md](docs/02_bom_and_ordering.md) for the complete bill of materials, dimensions, and ordering details.
+
+## Documentation
+
+| Document | Contents |
+|---|---|
+| [docs/01_assembly.md](docs/01_assembly.md) | Assembly sequence, cable routing, and usage notes |
+| [docs/02_bom_and_ordering.md](docs/02_bom_and_ordering.md) | Bill of materials, JLC3DP order settings, and print settings |
+| [docs/03_v10.10_design.md](docs/03_v10.10_design.md) | Detailed design and dimensions of the latest lower plate (v10.10) |
+| [docs/04_version_history.md](docs/04_version_history.md) | From v1 to v10.10: what changed, what failed, and how it was addressed |
+| [docs/05_known_issues.md](docs/05_known_issues.md) | Unverified items and known risks |
+| [firmware/](firmware/) | QMK code to keep the P40a keyboard LEDs off except during layer changes |
+
+## Version overview
+
+| Version | Summary |
+|---|---|
+| v1–v2 | Initial concept, cardboard mock-up, and hinge research |
+| v3–v3.x | Two hinges at the ends; integrated roof after removing the separate cover plate |
+| v4–v4.1 | End pivots, reinforcement, and weight reduction |
+| v5–v5.1 | Laptop-style rear hinge; phone moved toward the center |
+| v6–v8 | Long barrel hinge, stopper wings, and revised phone/battery orientation |
+| v9–v9.1 | Standardized on M2 hardware; finalized a three-plate print plan |
+| v10–v12 | Battery-compartment expansion (Concept 1), lightweight lattice, and compact-size study; later split into Concept 2 |
+| v10.1–v10.6 | Concept 2: 140° opening, rigid adapter, and three manufacturing sources |
+| **v10.7–v10.10** | **Power-button actuator, external charging access, and battery centering (latest)** |
+
+For details, see [docs/04_version_history.md](docs/04_version_history.md).
+
+## Photos and model views
+
+| | |
+|---|---|
+| ![Lower plate, top view](images/lower_plate_top.png) | ![Cable cavity](images/lower_plate_cable_cavity.png) |
+| Lower plate v10.10 (three power-button actuator bars are attached to the front edge for printing) | Cable cavity and bottom opening |
+| ![Left side](images/lower_plate_left_side.png) | ![Underside](images/lower_plate_underside.png) |
+| Charging access in the left wall | Bottom opening, viewed from below |
+
+## License
+
+No license has been selected yet. Choose one if you plan to share or reuse this work (for example, CC BY-NC-SA 4.0 or MIT, depending on your intended terms).
+
+## Author
+
+(Add your name or handle here.) The design was developed through conversations with Claude, using Python scripts to generate the STL files.
+
+---
+
+# 한국어 / Korean
+
 # writerDeck — 아이폰 6s로 쓰는 3D프린트 클램셸 글쓰기 기기
 
 ![완성 예상도](images/assembly_preview.png)
