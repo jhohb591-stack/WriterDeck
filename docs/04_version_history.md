@@ -1,3 +1,88 @@
+# Version History (v1 → v10.10)
+
+This is a concise record of **what each version was, what problem appeared, and how it was addressed**. The latest version, v10.10, is documented in detail in [03_v10.10_design.md](03_v10.10_design.md).
+
+> The early v1–v12 history was reconstructed from working notes, so dates and some numbers may be approximate. v10.1 onward is based on the files and conversation records. Older STL files are not included in this repository.
+
+## Two design branches: Concept 1 and Concept 2
+
+Two layouts were explored, depending on how the battery was placed.
+
+- **Concept 1:** a longer design with the newer battery moved to the left side of the lower plate (approx. 237.6 mm wide).
+- **Concept 2:** a design kept to the keyboard width (198 mm), with a slim power bank placed beneath the keyboard. Concept 1 was considered too long, so Concept 2 was redesigned.
+
+**This repository contains Concept 2** (v10.1–v10.10).
+
+## Timeline at a glance
+
+| Version | Period | Summary | Problem → change |
+|---|---|---|---|
+| v1–v2 | Early November | Initial concept | 190×80 upper plate + lower plate, 10 mm gap for hinge; cardboard mock-up. Hinge friction was unresolved → studied O-ring friction hinges and five-knuckle hinges |
+| v3 | Nov 8 | Two hinges at the ends | One hinge point felt unreliable under the heavy upper plate → split into two end hinges; reinforced knuckle walls, roots, and stops |
+| v3.x | Nov 8 | Simplification | Too many complex parts → removed separate cover and integrated the roof into the lower plate; removed lattice under keyboard |
+| v4 | Nov 10 | End pivots | Hinge mass concentrated near the center → removed central hinge block, rotated phone 180°, moved adapter/battery toward keyboard USB-C side (right) |
+| v4.1 | Nov 10 | Reinforcement and weight reduction | Reinforced roots, changed lid screws 4→6, 6 mm stopper protrusion, 2 mm floor |
+| v5 | Nov 10 | Laptop-style hinge | Complex L-shaped arms and keyboard not fully covered → moved hinge axis to upper rear edge of lower plate; extended upper plate by 22 mm (to 102 mm) |
+| v5.1 | Nov 10 | Phone centered | Phone sat too low → moved it up 11 mm |
+| v6 | Nov 10 | Long barrel hinge | Multiple hinge parts → one long barrel (center = upper plate, ends = lower plate); left part of lower plate open for cable routing |
+| v7 | Nov 10 | Print-in-place parts and stopper wings | Reduce extra hardware → printed washers and holders; full-length stopper wings, approx. 120° |
+| v8 | Nov 11 | Phone/battery orientation | Rotating phone 180° left too little cable length between keyboard and adapter → restored phone orientation and rotated battery 180° |
+| v9 | Nov 12 | First near-final design | M3 hardware unavailable → standardized on M2; three-part print plan (lid + washers / upper plate / lower plate); lower plate 198×110×37.5 |
+| v9.1 | Nov 14 | Keyboard plug opening | Plug clearance too tight → widened USB-C opening by 3 mm to x 146–159 and enlarged cable opening |
+| v10 | Nov 13 | Concept 1 | Expanded left side for a new battery (237.6 mm wide) → **too long; split into Concept 2** |
+| v11 | Nov 14 | Lightweight X-lattice | Lower plate too heavy → X-lattice infill, partitions, and openings; approx. 339 g total |
+| v12 | Nov 15 | Compact-size study | Reduced width, depth, and height → checked only in 3D preview, then proceeded with Concept 2 |
+| v10.1 | Mid-November | First Concept 2 print | Lower plate printed first; hinge groove was 0.3 mm too narrow and interfered |
+| v10.2 | Late November | Manufacturing files | Separate STLs prepared for JLC MJF (upper/lower plates and washers) and resin lid; lower plate later changed to PLA |
+| v10.5 | Nov 24 | 140° opening | 120° did not provide a good viewing angle on the lap → extended stopper wings to 140°; moved phone 16 mm right; adopted rigid OTG adapter |
+| v10.6 | Nov 25 | Hinge reinforcement | Set groove R7.5 and solid barrel, 2.0 mm wall; lid screws 8→6; added manufacturing source to filenames; ordered LIGHT upper plate instead of reinforced version |
+| v10.7 | Nov 29 | Power-button actuator | Power-bank button stayed pressed in pocket → added actuator bar, lowered keyboard seat 1 mm, enlarged USB-A bay and USB-C tunnel, removed pinch rib |
+| v10.8 | Nov 29 | Removed central post | USB-A plug could not pass the post in real hardware → removed post and added 24 mm rear-wall opening |
+| v10.9 | Nov 29 | Battery centered | Battery sat left of keyboard center → moved it 7.5 mm right to keyboard center x = 96 |
+| **v10.10** | **Nov 30** | **External charging opening** | Battery shift placed USB-C port 34 mm inward → widened left opening and connected it to a bottom opening instead of using an extension cable |
+
+## Version notes
+
+### v1–v3: How should it open?
+The first concept used a 190×80 mm upper plate for a landscape iPhone 6s, with the battery and keyboard below. The longest-running challenge was the **hinge**: friction was needed to hold the display open. O-ring friction hinges and five-knuckle hinges were studied, and the heavy upper plate led to two hinges at the ends. The need to route two cables through the hinge area continued to affect the design.
+
+### v4–v5.1: Moving the hinge to the rear
+The end pivots felt too concentrated around the center, so the hinge axis was moved to the **upper rear edge** of the lower plate, like a laptop hinge. The upper plate was extended by 22 mm to cover the keyboard, and the phone was moved toward the center.
+
+### v6–v8: One long barrel
+The hinge became one long barrel, with the center attached to the upper plate and the ends to the lower plate. Space was left for cable routing. Washers and cable holders became printed parts, and full-length stopper wings were added. The phone was briefly rotated 180°, but that left insufficient cable length, so its original orientation was restored.
+
+### v9–v9.1: First “complete” design
+M3 hardware was unavailable, so all fasteners were standardized on M2. A three-part print plan was created. The lower plate at this stage measured 198×110×37.5 mm (the v10.6 lower plate is 198×101.4×41.1 mm).
+
+### v10–v12: The fork in the design
+A new power bank led to Concept 1, which expanded the left side and increased the width to about 237.6 mm. That was too wide, so Concept 2 was designed to stay within the keyboard width. v11 explored X-lattice weight reduction; v12 was only checked in a 3D preview.
+
+### v10.1–v10.6: Refining Concept 2
+The first v10.1 lower plate revealed a hinge groove that was 0.3 mm too narrow. The opening angle was increased from 105° to 120° and finally **140°**, because the display was difficult to see when using the device on the lap. The first red 2-in-1 adapter did not recognize the keyboard, so it was replaced with a **rigid PHIXERO OTG adapter**. Manufacturing was split between JLC MJF for the upper plate, JLC resin for the lid, and makerspace PLA for the lower plate.
+
+### v10.7–v10.10: Fitting the real power bank
+After the power bank arrived, four practical issues led to four revisions:
+1. The power button stayed pressed inside the pocket → **actuator bar** (v10.7).
+2. The USB-A cable head could not pass the central post → **post removed** (v10.8).
+3. The battery was left of the keyboard center → **moved 7.5 mm right** (v10.9).
+4. The shift moved the external charging port farther inward → **connected wall and bottom openings** (v10.10).
+
+## Reference images
+
+| v10.7 left-wall section | v10.9 battery shift plan |
+|---|---|
+| ![v10.7](../images/v10.7_left_wall_strip.png) | ![v10.9](../images/v10.9_battery_shift_plan.png) |
+
+## Naming convention
+
+- vX.Y: X identifies the major structure; Y identifies revisions within that structure.
+- STL filenames follow: manufacturing_source_material_color__part_vX.Y.stl.
+
+---
+
+# 한국어 / Korean
+
 # 버전 이력 (v1 → v10.10)
 
 각 버전이 **무엇이었고, 무엇이 문제였고, 어떻게 고쳤는지**를 짧게 적었습니다. 가장 최신 v10.10만 [03_v10.10_design.md](03_v10.10_design.md) 에 자세히 있어요.
