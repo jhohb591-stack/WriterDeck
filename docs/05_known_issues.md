@@ -1,3 +1,49 @@
+# Known Risks and Unverified Items
+
+The design has passed **CAD/model checks only**. The upper plate, lid, and adapter had not yet arrived when this document was written. The following items must be checked during physical assembly. Once verified, change the checkbox to complete and record the measured result.
+
+## Items requiring fit or function checks
+
+| Status | Item | Why it may be a problem |
+|---|---|---|
+| ⬜ | Does the battery fit in the pocket? | Pocket is 124.2 × 66.6 mm; battery is approx. 123 × 66 mm. Clearance is about 0.3 mm per side, so print shrinkage may cause interference |
+| ⬜ | Do the 0.4 mm-thick, 1.2 mm-wide actuator tabs survive printing? | Tabs may break or fail to form. Three bars are included, so at least one may be usable |
+| ⬜ | Actual position of the power bank's USB-C port | Estimated from photos (±3 mm). If it does not align with the external charging opening, enlarge the opening |
+| ⬜ | Can external charging be connected by touch? | The port is about 34 mm inward from the wall, so it may be difficult to locate |
+| ⬜ | Do the keycaps clear the inside of the upper plate when closed? | Exact total keyboard height is not known |
+| ⬜ | Do the adapter ports and plugs fit inside the upper plate? | Adapter dimensions come from the product listing (35.1 × 18.3 × 8.7 mm); port positions have not been measured |
+| ⬜ | Is the provisional Ø3.2 mm insert-hole diameter correct? | Heat-set insert dimensions vary |
+| ⬜ | Are the lid, hinge, and keyboard screw lengths correct? | Lengths are estimates |
+| ⬜ | Does hinge friction hold the display? | There is no latch; holding force depends on bolt tension and washers |
+| ⬜ | Does the stopper withstand the 140° opening position? | The load from the upper plate is concentrated on the stopper wings |
+| ⬜ | Are supports needed for the lower-plate print? | Support requirements around hinge ears and other upper surfaces have not been confirmed |
+
+## Potential issues during use
+
+- **Power bank auto-shutdown:** Some power banks turn off after a period at low current. Keyboard-only operation may draw too little current. Test this.
+- **Pass-through charging:** It is not known whether this power bank can charge itself while powering the device.
+- **Actuator bar accidentally pressed in a bag:** The tip is 2 mm inside the outer wall and has a fingertip recess, but behavior under movement and pressure in a bag has not been tested.
+- **No latch or magnets:** The device may open by itself when carried. A magnet or latch could be considered for v10.11 if needed.
+- **Cables secured with tape:** Check whether cables are pulled or pinched during repeated opening and closing.
+- **Rough PLA surface:** Layer lines are visible on the lower plate; this was an intentional material/process choice.
+- **MJF upper-plate color:** Natural Gray is expected to be matte; actual texture and appearance must be checked after delivery.
+
+## Possible v10.11 changes
+
+After assembly, consider these in order if needed:
+1. Battery-pocket clearance (±0.2 mm adjustment).
+2. Actuator-tab thickness or actuator position.
+3. External charging opening size/position.
+4. Add a latch or magnet mounting point.
+
+## Firmware
+
+- The LED code (firmware/leds.c) has **not been built or tested on the keyboard**. See [firmware/README.md](../firmware/README.md).
+
+---
+
+# 한국어 / Korean
+
 # 알려진 위험과 미검증 항목
 
 이 설계는 **모델 검사까지만 통과**했고, 상판·뚜껑·어댑터가 도착하기 전입니다. 아래는 조립하면서 하나씩 확인해야 할 것들이에요. 확인되면 ✅로 바꾸고 결과(치수)를 적어 주세요.
