@@ -1,3 +1,79 @@
+# Assembly Guide (v10.10 Lower Plate + v10.6 Upper Plate/Lid)
+
+> This guide was written before physical assembly. CAD interference checks passed, but the real parts may fit differently. If anything does not fit, check [05_known_issues.md](05_known_issues.md) first.
+
+## Assembly at a glance
+
+Sequence: install inserts → populate the lower plate → fasten the hinge → install the phone in the upper plate → route cables → attach the lid. **Install the heat-set inserts before assembling the hinge.**
+
+1. **Prepare the printed parts**
+   - Remove loose powder from the MJF upper plate and clear its holes. On the PLA lower plate, clean up only elephant's foot around the bottom edge and any support marks.
+   - Three **power-button actuator bars** are printed attached to the outside front edge by thin breakaway tabs. They have the same shape; use one and keep two as spares (see [03_v10.10_design.md](03_v10.10_design.md)). Cut the tab of one bar with a knife to separate it.
+
+2. **Install the heat-set inserts**
+   - Install 2 inserts at the two ends of the upper-plate hinge barrel, 6 at the lid screw bosses, and 4 in the lower-plate keyboard mounting bosses (12 total).
+   - Use a soldering iron slowly and keep each insert vertical. The model currently uses a provisional Ø3.2 mm hole, so **check that it matches your inserts first**. Test with one insert before installing the rest.
+
+3. **Install the actuator bar, then the power bank**
+   - Insert the bar (3×3 mm shaft, 7×5 mm head) **from inside the pocket toward the front wall**. The shaft passes through the front-wall guide hole; the head catches on the inner guide block and prevents the bar from falling out. The tip remains 2 mm inside the outer wall.
+   - Place the power bank in the lower-plate pocket (66.6 × 124.2 mm, 11 mm high), with its port end (short side) facing **left**.
+   - The power button should face the front/user-facing long side. The actuator bar in the front wall presses that button.
+   - If the pocket is too tight, carefully trim 0.2–0.3 mm from the edge with a knife. Do not leave the button continuously pressed after installation.
+
+4. **Mount the keyboard**
+   - Place the P40a on the keyboard seating surface and secure it with four M2 screws. Align the keyboard's USB-C port with the opening in the right wall (x = 146–159).
+
+5. **Fasten the hinge**
+   - Hold the upper plate at about 100° open and slide it into place from the rear toward the front. Tighten the M2 bolts in this order: lower-plate hinge ear → washer → end of the upper-plate barrel.
+   - Bolt tension determines **hinge friction**. If too loose, the display will fall; if too tight, the insert area may be crushed. An O-ring groove method (2.4 mm inner diameter) was used in an earlier version, but has not been validated for this version.
+
+6. **Install the phone and cables**
+   - Place the iPhone in the upper-plate window with the adapter already plugged in, then connect the cables.
+
+7. **Attach the lid**
+   - Place the lid and secure it with six M2 screws. The screw heads sit inside the lid's counterbores (reference head dimensions: Ø3.8 mm, 1.3 mm high).
+
+## Cable routing
+
+```
+ [P40a USB-C port]──right-angle C cable──[adapter end port] ← plugs directly into iPhone Lightning
+                                           [adapter side port]──straight C──USB-A cable──[power bank USB-A]
+```
+
+- The keyboard cable must have **right-angle plugs at both ends** so it does not hit the wall and bend sharply. The measured maximum straight-line distance is about 245 mm including plugs, so a **30 cm** cable is suitable.
+- Plug the right-angle end into the adapter's end port. Route the cable upward from below the hinge area.
+- Route the cable from the power bank's USB-A port through the **open cable bay** in the lower plate (x = 0.5–34.5), then through the **rear-wall opening** (x = 0.5–24) toward the upper plate. The opening is near the hinge axis, so the cable should not bend sharply during opening and closing.
+- Secure cables with **tape**; there are no dedicated cable clips.
+
+## Charging
+
+- The power bank requires **one press of its button** before it starts charging. The actuator bar in the lower plate's front wall is designed to press it. The bar tip sits 2 mm inside the outer wall, and a fingertip recess allows manual operation while reducing accidental presses in a bag.
+- For external charging, pass a USB-C cable through the **left-wall opening** (18 mm wide) and plug it directly into the power bank's USB-C port. The opening continues through the bottom, allowing a finger to support the plug from underneath.
+- The opening is small, so you may need to locate the port by touch rather than sight. If this is inconvenient, redesigning the port area is a candidate for v10.11.
+
+## Usage notes
+
+- Maximum opening angle is **140°**, where the stopper wings contact the rear of the lower plate. Do not force it farther.
+- The power bank may shut off automatically at low current. Keyboard-only use may draw too little current; this needs to be tested.
+- Keyboard LEDs consume power. Consider using the code in [firmware/](../firmware/) to keep them off during normal use.
+
+## Post-assembly checklist
+
+- [ ] The power bank fits in the 124.2 × 66.6 mm pocket and its power button is not held down.
+- [ ] The actuator bar presses the button and charging starts.
+- [ ] The keyboard USB-C plug aligns with the right-wall opening (around x = 152.5).
+- [ ] The insert holes match the inserts being used.
+- [ ] The four keyboard screws align with the keyboard mounting holes.
+- [ ] The adapter and both plugs fit inside the upper plate, and the lid closes.
+- [ ] The keycaps do not touch the inside surface of the upper plate when closed.
+- [ ] The hinge opens to 140° and holds the display at the selected angle.
+- [ ] The external charging cable passes through the left opening and reaches the power bank's USB-C port.
+- [ ] Measure the actual weight (estimated at approx. 235 g) and record it here.
+
+---
+
+# 한국어 / Korean
+
 # 조립 설명서 (v10.10 하판 + v10.6 상판/뚜껑)
 
 > 아직 실물 조립 전에 쓴 문서입니다. 모델 간섭 검사는 통과했지만 실제로 끼워 보면 달라질 수 있어요. 막히는 부분은 [05_known_issues.md](05_known_issues.md) 를 먼저 보세요.
