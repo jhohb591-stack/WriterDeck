@@ -1,3 +1,24 @@
+# STL Files
+
+| File | Manufacturing source | Purpose |
+|---|---|---|
+| Makerspace_Cubicon_PLA_Black__lower_plate_v10.10.stl | Makerspace, black PLA | Lower plate (includes three actuator bars attached to the outside front edge) |
+| Makerspace_Cubicon_PLA_Black__hinge_washers_x2_v10.6.stl | Makerspace, black PLA | Two hinge washers |
+| JLC_MJF_PA11_NaturalGray__upper_plate_LIGHT_v10.6.stl | JLC3DP MJF PA11 | Upper plate (LIGHT version; used) |
+| JLC_Resin_JLCBlack__lid_v10.6.stl | JLC3DP JLC Black resin | Lid |
+| JLC_MJF_PA11_NaturalGray__upper_plate_v10.6.stl | JLC3DP MJF PA11 | Reinforced upper plate (not used; reference only) |
+
+All dimensions are in millimeters. Filename convention: manufacturing_source_material_color__part_version.stl.
+
+## When opening the lower-plate STL
+
+- Three small actuator bars are attached by thin breakaway tabs outside the front of the lower plate (−Y direction). They are identical; use one and keep the others as spares.
+- In the slicer preview, check that the actuator-bar tabs connect to the main body for at least 2–3 bottom layers.
+
+---
+
+# 한국어 / Korean
+
 # STL 파일
 
 | 파일 | 출력처 | 용도 |
