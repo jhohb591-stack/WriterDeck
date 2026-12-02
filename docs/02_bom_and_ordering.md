@@ -1,3 +1,77 @@
+# Bill of Materials and Ordering Guide
+
+## Printed parts
+
+| Part | Manufacturing process / material | STL | Qty. |
+|---|---|---|---:|
+| Upper plate (LIGHT, approx. 52 g) | JLC3DP · MJF PA11 nylon · Natural Gray · unfinished | JLC_MJF_PA11_NaturalGray__upper_plate_LIGHT_v10.6.stl | 1 |
+| Lid | JLC3DP · resin · JLC Black · unfinished | JLC_Resin_JLCBlack__lid_v10.6.stl | 1 |
+| Lower plate (approx. 160 g) | Local makerspace, Cubicon Single Plus · black PLA | Makerspace_Cubicon_PLA_Black__lower_plate_v10.10.stl | 1 |
+| Hinge washers | Printed on the same PLA plate as the lower plate | Makerspace_Cubicon_PLA_Black__hinge_washers_x2_v10.6.stl | 1 file (contains 2) |
+
+- The lower plate measures 198 × 101.4 × 41.1 mm. Including the actuator bars at the front, the required print depth is approximately **110 mm**. It fits on the Single Plus 240 × 190 mm build plate.
+- The upper_plate_v10.6 STL without LIGHT in its filename is the reinforced version. It is heavier and more expensive at JLC, so it was not ordered.
+- The upper plate, including its stopper wings and hinge barrel, is a single printed part.
+
+## JLC3DP order settings
+
+**Upper plate (MJF)**
+1. Upload the upper-plate STL → 3D Printing → select **MJF → PA11-HP Nylon**, color **Natural Gray**, with no post-processing.
+2. The surface has a grainy texture. Use ±0.3 mm as the assumed tolerance (within 100 mm); verify the insert holes against the actual inserts.
+
+**Lid (resin)**
+1. Upload the lid STL → select **Resin → JLC Black**, with no post-processing.
+2. The surface is smooth and glossy. A tolerance of ±0.2 mm (within 100 mm) was assumed.
+
+> Prices and lead times vary, so they are intentionally not listed. Uploading the STL to JLC3DP will provide a current quote.
+
+## Makerspace print settings (Cubicon Single Plus)
+
+| Setting | Value |
+|---|---|
+| Material | Black PLA |
+| Layer height | 0.2 mm |
+| Walls/perimeters | 4 |
+| Infill | 100% recommended (the lower plate already contains internal lattice cavities) |
+| Orientation | Bottom face on the build plate (STL orientation unchanged) |
+| Supports | Inspect the hinge ears and upper edges of openings in the slicer; add only where needed |
+| Build plate | Fits within 240 × 190 mm |
+
+These settings were carried over from an earlier version (v9) and have **not** been tested with the v10.10 lower plate. Before printing, check in the slicer preview that the actuator-bar tabs (0.4 mm thick) are printable.
+
+## Complete bill of materials (BOM)
+
+| Item | Qty. | Notes |
+|---|---:|---|
+| iPhone 6s | 1 | Landscape orientation, Home button on the left |
+| P40a keyboard | 1 | 4 × 10 ortholinear, wired USB-C, Vial/QMK; four mounting holes |
+| TNTOR power bank | 1 | Approx. 123 × 66 × 9.9 mm (power button protrudes 2 mm). Pocket: 124.2 × 66.6 × 11 mm (0.3–0.6 mm clearance) |
+| PHIXERO Lightning-to-dual-USB-C adapter | 1 | 35.1 × 18.3 × 8.7 mm. Port positions need to be measured |
+| Keyboard cable | 1 | USB-C with matching right-angle plugs at both ends; 30 cm recommended |
+| Power cable | 1 | Power bank USB-A port to adapter side port; straight USB-C plug. Check the route because the USB-A head is thick |
+| M2 heat-set inserts | 12 | 6 in upper-plate lid bosses + 2 at upper-plate hinge ends + 4 in lower-plate keyboard mounts. Hole diameter Ø3.2 mm is provisional; verify against the inserts |
+| M2 button-head lid screws | 6 | Based on Ø3.8 mm head diameter and 1.3 mm head height. Length estimated at 5–6 mm; verify |
+| M2 hinge screws | 2 | Pass through lower-plate ears into inserts at the upper-plate barrel ends. Length estimated at 8–10 mm; verify |
+| M2 keyboard screws | 4 | Determine length from keyboard plate thickness and boss height; verify |
+| Tape | Small amount | Cable retention |
+| Optional 2.4 mm ID rubber O-rings | As needed | If hinge friction is insufficient |
+
+## Key dimensions
+
+| Feature | Value |
+|---|---|
+| Closed dimensions | 198 × 101.4 × 41.1 mm |
+| Opening angle | 0–140° |
+| Lower plate | 198 × 101.4 × 41.1 mm |
+| Upper plate | Phone is positioned 16 mm to the right of the upper plate's center |
+| Lid | 2 mm thick, secured with 6 screws |
+| Hinge | Long barrel along the upper rear edge of the lower plate (center barrel = upper plate, end ears = lower plate); groove R7.5, barrel radius 6.9 |
+| Total weight | Approx. 235 g, estimated from model volume; excludes cable, phone, and keyboard |
+
+---
+
+# 한국어 / Korean
+
 # 부품 목록과 주문 방법
 
 ## 출력물
