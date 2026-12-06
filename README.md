@@ -78,13 +78,13 @@ For details, see [docs/04_version_history.md](docs/04_version_history.md).
 
 ## 3D Viewer
 
-Explore the WriterDeck enclosure in an interactive browser-based viewer: [Open the 3D viewer](viewer/).
+Explore the WriterDeck enclosure in an interactive browser-based viewer: [Open the hosted 3D viewer](https://jhohb591-stack.github.io/WriterDeck/viewer/) (after GitHub Pages is enabled; see [viewer setup](viewer/README.md)).
 
 The viewer includes an opening-angle slider, exploded view, camera presets, and component visibility controls. It uses the lower plate v10.10 and upper plate/lid v10.6 geometry. The phone, keyboard, and power bank are simplified reference shapes.
 
 ## 라이브 3D 뷰어
 
-브라우저에서 WriterDeck 외형을 직접 돌려 보고 열림 각도와 분해 상태를 확인할 수 있습니다. [WriterDeck 3D 뷰어 열기](viewer/)
+브라우저에서 WriterDeck 외형을 직접 돌려 보고 열림 각도와 분해 상태를 확인할 수 있습니다. [WriterDeck 3D 뷰어 열기](https://jhohb591-stack.github.io/WriterDeck/viewer/) (GitHub Pages 설정 후 이용 가능하며, 설정 방법은 [viewer/README.md](viewer/README.md)를 참고하세요.)
 
 열림 각도 조절, 분해 보기, 시점 변경, 부품별 표시/숨기기를 지원합니다. 하판 v10.10과 상판·뚜껑 v10.6 형상을 사용하며, 폰·키보드·보조배터리는 위치 확인용 단순 모형입니다.
 
