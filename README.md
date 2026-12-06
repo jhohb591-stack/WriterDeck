@@ -78,11 +78,15 @@ For details, see [docs/04_version_history.md](docs/04_version_history.md).
 
 ## License
 
-No license has been selected yet. Choose one if you plan to share or reuse this work (for example, CC BY-NC-SA 4.0 or MIT, depending on your intended terms).
+The CAD/STL files, documentation, and project images in this repository are licensed under **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**. You may use, modify, and share them for noncommercial purposes with attribution. Commercial use is not permitted.
+
+The firmware source code in `firmware/` is licensed separately under the **PolyForm Noncommercial License 1.0.0**. See [firmware/LICENSE](firmware/LICENSE).
+
+These licenses do not grant rights to third-party components, trademarks, or hardware.
 
 ## Author
 
-(Add your name or handle here.) The design was developed through conversations with Claude, using Python scripts to generate the STL files.
+**jhohb591**. The design was developed through conversations with Claude, using Python scripts to generate the STL files.
 
 ---
 
@@ -168,8 +172,12 @@ No license has been selected yet. Choose one if you plan to share or reuse this 
 
 ## 라이선스
 
-아직 정하지 않았습니다. 저장소를 만들 때 직접 고르세요(예: 개인 취미 공유라면 CC BY-NC-SA 4.0 또는 MIT).
+이 저장소의 CAD/STL 파일, 문서, 프로젝트 이미지는 **Creative Commons 저작자표시-비영리 4.0 국제 라이선스(CC BY-NC 4.0)**로 공개합니다. 출처를 표시하면 비영리 목적의 사용·수정·공유가 가능합니다. 상업적 이용은 허용하지 않습니다.
+
+`firmware/` 안의 펌웨어 소스 코드는 별도로 **PolyForm Noncommercial License 1.0.0**을 적용합니다. [firmware/LICENSE](firmware/LICENSE)를 확인하세요.
+
+제3자 구성요소, 상표 및 하드웨어에 대한 권리는 이 라이선스에 포함되지 않습니다.
 
 ## 만든 사람
 
-(여기에 이름/닉네임을 적으세요.) 설계는 Claude와 대화하며 파이썬으로 STL을 생성하는 방식으로 진행했습니다.
+**우주달빛만득 (jhohb591)**. 설계는 Claude와 대화하며 파이썬으로 STL을 생성하는 방식으로 진행했습니다.
