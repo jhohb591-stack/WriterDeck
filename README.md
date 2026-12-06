@@ -80,7 +80,7 @@ For details, see [docs/04_version_history.md](docs/04_version_history.md).
 
 The CAD/STL files, documentation, and project images in this repository are licensed under **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**. You may use, modify, and share them for noncommercial purposes with attribution. Commercial use is not permitted.
 
-The firmware source code in `firmware/` is licensed separately under the **PolyForm Noncommercial License 1.0.0**. See [firmware/LICENSE](firmware/LICENSE).
+The firmware source code in `firmware/` is licensed under **GNU General Public License v2.0 or later (GPL-2.0-or-later)**, consistent with the QMK firmware licensing model. See [firmware/LICENSE](firmware/LICENSE).
 
 These licenses do not grant rights to third-party components, trademarks, or hardware.
 
@@ -178,7 +178,7 @@ Follow the making of WriterDeck on the Naver blog: [Fiddler's Green | 우주달�
 
 이 저장소의 CAD/STL 파일, 문서, 프로젝트 이미지는 **Creative Commons 저작자표시-비영리 4.0 국제 라이선스(CC BY-NC 4.0)**로 공개합니다. 출처를 표시하면 비영리 목적의 사용·수정·공유가 가능합니다. 상업적 이용은 허용하지 않습니다.
 
-`firmware/` 안의 펌웨어 소스 코드는 별도로 **PolyForm Noncommercial License 1.0.0**을 적용합니다. [firmware/LICENSE](firmware/LICENSE)를 확인하세요.
+`firmware/` 안의 펌웨어 소스 코드는 QMK 펌웨어 라이선스 모델에 맞춰 **GNU 일반 공중 사용 허가서 버전 2 또는 이후 버전(GPL-2.0-or-later)**으로 공개합니다. [firmware/LICENSE](firmware/LICENSE)를 확인하세요.
 
 제3자 구성요소, 상표 및 하드웨어에 대한 권리는 이 라이선스에 포함되지 않습니다.
 
