@@ -84,6 +84,10 @@ The firmware source code in `firmware/` is licensed separately under the **PolyF
 
 These licenses do not grant rights to third-party components, trademarks, or hardware.
 
+## Project Journal
+
+Follow the making of WriterDeck on the Naver blog: [Fiddler's Green | 우주달빛만득](https://m.blog.naver.com/mandeukspace).
+
 ## Author
 
 **jhohb591**. The design was developed through conversations with Claude, using Python scripts to generate the STL files.
@@ -177,6 +181,10 @@ These licenses do not grant rights to third-party components, trademarks, or har
 `firmware/` 안의 펌웨어 소스 코드는 별도로 **PolyForm Noncommercial License 1.0.0**을 적용합니다. [firmware/LICENSE](firmware/LICENSE)를 확인하세요.
 
 제3자 구성요소, 상표 및 하드웨어에 대한 권리는 이 라이선스에 포함되지 않습니다.
+
+## 제작 기록
+
+WriterDeck 제작 과정은 네이버 블로그 [Fiddler's Green | 우주달빛만득](https://m.blog.naver.com/mandeukspace)에서도 볼 수 있습니다.
 
 ## 만든 사람
 
