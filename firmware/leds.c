@@ -1,3 +1,6 @@
+// Copyright 2026 우주달빛만득 (jhohb591)
+// SPDX-License-Identifier: GPL-2.0-or-later
+
 // Light the LEDs only for a moment when the layer changes (and while Caps Lock is on).
 // The rest of the time they stay completely dark to save power.
 //
